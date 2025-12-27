@@ -1,1 +1,2 @@
-# python-code
+"phython basic tutorial" 
+"phython basic tutorial" 
